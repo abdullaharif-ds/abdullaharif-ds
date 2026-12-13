@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="230" viewBox="0 0 360 230" role="img" aria-label="Sheet 04: SquishIt"><title>Sheet 04: SquishIt</title>
+<defs><pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#8a93a6" stroke-opacity=".09" stroke-width=".7"/></pattern>
+<pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#9aa3b5" stroke-opacity=".14" stroke-width="1"/></pattern>
+<linearGradient id="bgs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090a0c"/><stop offset=".55" stop-color="#101216"/><stop offset="1" stop-color="#16181d"/></linearGradient><clipPath id="cl"><rect width="360" height="230" rx="14"/></clipPath></defs>
+<style>
+.m{font-family:'SF Mono','Cascadia Mono',Consolas,'Courier New',monospace}.s{font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif}
+.dr{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.8s ease-out forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.fi{opacity:0;animation:fi .8s ease-out forwards}@keyframes fi{to{opacity:1}}
+.bl{animation:bl 2.4s ease-in-out infinite}@keyframes bl{0%,42%{opacity:1}56%,86%{opacity:.12}100%{opacity:1}}
+.cu{animation:cu 1s steps(1) infinite}@keyframes cu{0%,50%{opacity:1}50.1%,100%{opacity:0}}
+.scan{animation:sc 4.5s ease-in-out infinite alternate}@keyframes sc{from{transform:translateY(0)}to{transform:translateY(296px)}}
+.cyc{opacity:0;animation:cyc 9s ease-in-out infinite}@keyframes cyc{0%{opacity:0}6%,30%{opacity:1}36%,100%{opacity:0}}
+.pu{animation:pu 3s ease-in-out infinite}@keyframes pu{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.dr{stroke-dashoffset:0}.fi{opacity:1}.cyc{opacity:0}.cyc.first{opacity:1}}
+</style>
+<g clip-path="url(#cl)"><rect width="360" height="230" fill="url(#bgs)"/><rect width="360" height="230" fill="url(#g1)"/><rect width="360" height="230" fill="url(#g2)"/></g>
+<rect class="dr" pathLength="1" x="10" y="10" width="340" height="210" rx="6" fill="none" stroke="#3a3f4a" stroke-width="1.4"/>
+<g class="fi" style="animation-delay:0.9000000000000001s"><rect x="22" y="48" width="316" height="124" rx="6" fill="#14161b" stroke="#2a2e38"/><rect x="10" y="10" width="86" height="26" fill="#f2b84b"/><text class="m" x="22" y="28" font-size="12" font-weight="700" fill="#0c0d10">SHEET 04</text><text class="s" x="38" y="84" font-size="21" font-weight="700" fill="#eceef2">SquishIt</text><text class="s" x="38" y="110" font-size="14" fill="#aab1bd">Image compressor in the browser.</text><text class="s" x="38" y="131" font-size="14" fill="#aab1bd">PNG, JPG and more. Files stay on</text><text class="s" x="38" y="152" font-size="14" fill="#aab1bd">your device, nothing uploads.</text><path d="M38 168h284M38 162v12M322 162v12" stroke="#f2b84b" stroke-width="1" class="pu"/><rect x="200" y="182" width="150" height="36" fill="#1b1e24" stroke="#3a3f4a" stroke-width="1"/><line x1="258" x2="258" y1="182" y2="218" stroke="#3a3f4a"/><text class="m" x="207" y="196" font-size="8" fill="#8f97a5">LANG</text><text class="s" x="207" y="211" font-size="12" font-weight="600" fill="#eceef2">HTML, JS</text><text class="m" x="265" y="196" font-size="8" fill="#8f97a5">SCALE</text><text class="s" x="265" y="211" font-size="12" font-weight="600" fill="#eceef2">1:1</text></g></svg>
